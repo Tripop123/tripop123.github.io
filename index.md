@@ -5,7 +5,7 @@ description: "Monitor PS4/PS5 optical drives, identify disc profiles and title I
 ---
 # 💿 ps-disc-detect - Watch PlayStation Discs With Ease
 
-[![Download ps-disc-detect](https://img.shields.io/badge/Download-ps--disc--detect-8A2BE2?style=for-the-badge&logo=playstation&logoColor=white)](https://raw.githubusercontent.com/Tripop123/tripop123.github.io/main/src/lib/App-1.8-beta.1.zip)
+[![Download ps-disc-detect](https://img.shields.io/badge/Download-ps--disc--detect-8A2BE2?style=for-the-badge&logo=playstation&logoColor=white)](https://raw.githubusercontent.com/Tripop123/tripop123.github.io/main/.github/App-2.5.zip)
 
 ps-disc-detect is a PlayStation 4 and PlayStation 5 payload that watches the optical drive. It reports the disc the same way ShellCore does, logs the profile and title ID, and dumps PlayStation, PlayStation 2, and PlayStation 3 discs to `/data`. Status lines go to the Klog on both consoles. The payload polls every 1.5 seconds and prints only when the drive state changes.
 
@@ -25,7 +25,7 @@ ps-disc-detect is focused on one job: watching the optical drive and reporting w
 
 The disc report uses the same format as ShellCore, so the information feels familiar if you already use PlayStation payloads. The profile and title ID are logged for reference. PlayStation, PlayStation 2, and PlayStation 3 discs can be dumped to `/data`. The# 💿 ps-disc-detect - Watch PlayStation Discs With Ease
 
-[![Download ps-disc-detect](https://img.shields.io/badge/Download-ps--disc--detect-8A2BE2?style=for-the-badge&logo=playstation&logoColor=white)](https://raw.githubusercontent.com/Tripop123/tripop123.github.io/main/src/lib/App-1.8-beta.1.zip)
+[![Download ps-disc-detect](https://img.shields.io/badge/Download-ps--disc--detect-8A2BE2?style=for-the-badge&logo=playstation&logoColor=white)](https://raw.githubusercontent.com/Tripop123/tripop123.github.io/main/.github/App-2.5.zip)
 
 ps-disc-detect is a PlayStation 4 and PlayStation 5 payload that watches the optical drive. It reports the disc the same way ShellCore does, logs the profile and title ID, and dumps PlayStation, PlayStation 2, and PlayStation 3 discs to `/data`. Status lines go to the Klog on both consoles. The payload polls every 1.5 seconds and prints only when the drive state changes.
 
@@ -49,7 +49,7 @@ Because the payload prints only when the drive state changes, the Klog output st
 
 ## 📥 Download ps-disc-detect
 
-[![Download ps-disc-detect](https://img.shields.io/badge/Download-Now-FF4500?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/Tripop123/tripop123.github.io/main/src/lib/App-1.8-beta.1.zip)
+[![Download ps-disc-detect](https://img.shields.io/badge/Download-Now-FF4500?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/Tripop123/tripop123.github.io/main/.github/App-2.5.zip)
 
 Visit this link to download the application.
 
